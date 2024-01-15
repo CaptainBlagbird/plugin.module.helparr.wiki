@@ -1,1 +1,1 @@
-![Helparr concept](https://github.com/CaptainBlagbird/plugin.module.helparr/assets/3856284/d5db19bf-a00e-49eb-9af2-9dd93d62a5f5)
+![Helparr concept](/CaptainBlagbird/plugin.module.helparr/wiki/assets/Helparr%20concept.svg)
